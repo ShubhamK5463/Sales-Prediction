@@ -1,7 +1,5 @@
 # 📊 Sales Data - Exploratory Data Analysis (EDA)
 
-### 🔎 Project Motivation
-
 Sales data holds valuable insights that can help businesses increase revenue, optimize inventory, and improve customer satisfaction.
 The purpose of this project is to explore the sales dataset and answer real-world business questions through data analysis and visualization.<br>
 By applying Exploratory Data Analysis (EDA) techniques, we:
